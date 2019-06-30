@@ -32,3 +32,10 @@ Logged in users can see who is following them
 Logged in users have a private dashboard that displays their posts and posts of users they are following
 Logged in users have a profile that displays all of their posts
 ## 8. Production README (3/8/2019, 1 day)
+
+
+#### [Home](https://github.com/BabyDylPo/FullStackProject-instagram/wiki)
+#### [Schema](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Schema)
+#### [Sample State](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Sample-State)
+#### [Front End Routes](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Front-End-Routes)
+#### [Back End Routes](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Back-End-Routes)
