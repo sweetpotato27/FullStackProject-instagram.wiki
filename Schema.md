@@ -100,3 +100,9 @@
 | `belongs_to: :user`        | `:id`       | `user_id:`   | `:User`       |
 | `belongs_to: :comment`     | `:id`       | `comment_id:`| `:Comment`    |
 
+
+#### [Home](https://github.com/BabyDylPo/FullStackProject-instagram/wiki)
+#### [Sample State](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Sample-State)
+#### [MVP List](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/MVP-List)
+#### [Front End Routes](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Front-End-Routes)
+#### [Back End Routes](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Back-End-Routes)
