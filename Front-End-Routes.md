@@ -1,4 +1,4 @@
-## __'Component Organization'__
+## __`Component Organization`__
 - Root
    * App
       - NavBar
