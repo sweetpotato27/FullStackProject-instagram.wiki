@@ -1,3 +1,4 @@
+# Finstagram
 Welcome to the FullStackProject-instagram wiki!
 ### [Schema](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Schema)
 ### [Sample State](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Sample-State)
