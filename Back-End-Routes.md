@@ -16,3 +16,8 @@
 * `PATCH api/posts/:id` - updates a comment and persists new data to back-end database
 * `DELETE api/posts/:id` - removes a comment from the back-end database
 
+#### [Home](https://github.com/BabyDylPo/FullStackProject-instagram/wiki)
+#### [Schema](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Schema)
+#### [Sample State](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Sample-State)
+#### [MVP List](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/MVP-List)
+#### [Front End Routes](https://github.com/BabyDylPo/FullStackProject-instagram/wiki/Front-End-Routes)
