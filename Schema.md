@@ -7,7 +7,7 @@
 | `email`           | string    | not null, unique, indexed      |
 | `session_token`   | string    | not null, unique, indexed      |
 | `password_digest` | string    | not null                       |
-| `website`         | string    |                                |
+| `website`         | string    | unique                         |
 | `bio`             | string    | limit: 200                     |
 | `display_name`    | string    | limit: 50                      |
 | `phone_number`    | string    | limit: 15                      |
