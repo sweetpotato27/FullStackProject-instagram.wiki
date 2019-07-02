@@ -1,4 +1,4 @@
-**`Users`**
+### **`users`**
 
 | Column Name       | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -14,7 +14,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-**`Posts`**
+### **`posts`**
 
 | Column Name        | Data Type | Details                        |
 |--------------------|-----------|--------------------------------|
@@ -25,7 +25,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
-**`Post Likes`**
+### **`post likes`**
 
 | Column Name        | Data Type | Details                        |
 |--------------------|-----------|--------------------------------|
@@ -36,7 +36,7 @@
 | `updated_at`       | datetime  | not null                       |
 | `liker_id, post_id`|           | unique, indexed                |
 
-**`Comments`**
+### **`comments`**
 
 | Column Name        | Data Type | Details                        |
 |--------------------|-----------|--------------------------------|
@@ -47,7 +47,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
-**`Comment Likes`**
+## **`comment likes`**
 
 | Column Name           | Data Type | Details                        |
 |-----------------------|-----------|--------------------------------|
@@ -60,7 +60,7 @@
 
 ## `Associations`
 
-**`Users`**
+### **`users`**
 
 | Associations               | Primary Key | Foreign Key | Class Name     |
 |----------------------------|-------------|-------------|----------------|
@@ -69,7 +69,7 @@
 | `has_many: :comments`      | `:id`       | `user_id:`  | `:Comment`     |
 | `has_many: :comment_likes` | `:id`       | `user_id:`  | `:CommentLike` |
 
-**`Posts`**
+### **`posts`**
 
 | Associations               | Primary Key | Foreign Key | Class Name     |
 |----------------------------|-------------|-------------|----------------|
@@ -77,7 +77,7 @@
 | `has_many: :likes`         | `:id`       | `post_id:`  | `:PostLike`    |
 | `has_many: :comments`      | `:id`       | `post_id:`  | `:Comment`     |
 
-**`Post Likes`**
+### **`post likes`**
 
 | Associations               | Primary Key | Foreign Key  | Class Name    |
 |----------------------------|-------------|--------------|---------------|
@@ -85,7 +85,7 @@
 | `belongs_to: :post`        | `:id`       | `post_id:`   | `:Post`       |
  
 
-**`Comments`**
+### **`comments`**
 
 | Associations               | Primary Key | Foreign Key | Class Name     |
 |----------------------------|-------------|-------------|----------------|
@@ -93,7 +93,7 @@
 | `belongs_to: :post`        | `:id`       | `image_id:` | `:Post`        |
 | `has_many: :likes`         | `:id`       | `user_id:`  | `:Comment`     |
 
-**`Comment Likes`**
+### **`comment likes`**
 
 | Associations               | Primary Key | Foreign Key  | Class Name    |
 |----------------------------|-------------|--------------|---------------|
