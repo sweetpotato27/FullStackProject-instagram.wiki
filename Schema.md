@@ -20,7 +20,8 @@
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key, indexed |
 | `user_id`          | integer   | not null, unique, indexed      |
-| `image_url`        | integer  | not null                        |
+| `image_url`        | integer   | not null                       |
+| `liker_id`         | integer   | not null, unique, indexed      |
 | `caption`          | string    | not null                       |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
